@@ -15,7 +15,7 @@ output_folder.mkdir(exist_ok=True)
 #  Importing dataframes 
 # ===========================================================================================
 
-df = pd.read_csv(r'C:\Users\mexar\OneDrive\DE_Academy\User_Referral_Program\Data\referral.csv')
+df = pd.read_csv(Path(__file__).resolve().parent.parent / 'Data' / 'referral.csv')
 
 # ===========================================================================================
 #  checking dataframes structure and data types
